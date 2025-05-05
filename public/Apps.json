@@ -1,185 +1,185 @@
 [
     {
       "id": "app001",
-      "name": "Programming Hero",
-      "developer": "Programming Hero Ltd.",
-      "thumbnail": "https://i.ibb.co/sWbb4Z5/programming-hero-thumb.jpg",
-      "banner": "https://i.ibb.co/vj5rT68/programming-hero-banner.jpg",
-      "downloads": 3500000,
+      "name": "Khan Academy",
+      "developer": "Khan Academy",
+      "thumbnail": "https://i.ibb.co.com/bMQFqwnX/Khan-Academy-Thumbnail.png",
+      "banner": "https://i.ibb.co.com/PZ5tZKRR/Khan-Academy-banner.jpg",
+      "downloads": 15000000,
       "category": "Education",
-      "rating": 4.8,
-      "description": "Programming Hero is a fun and interactive way to learn programming. Whether you're a beginner or looking to brush up your skills, this app makes learning to code exciting and practical.",
+      "rating": 4.9,
+      "description": "Khan Academy offers free world-class education for anyone, anywhere. Learn math, science, history, and more with interactive lessons.",
       "features": [
-        "Interactive coding lessons",
-        "Real-world projects",
-        "Gamified learning experience"
+        "Thousands of video lessons",
+        "Personalized learning dashboard",
+        "Practice exercises"
       ],
       "reviews": [
         {
-          "user": "coder_nadia",
+          "user": "mathlover99",
           "rating": 5,
-          "comment": "Best app for beginners! The lessons are super easy to follow and engaging."
+          "comment": "Incredible resource for learning! Helped me ace my exams."
         }
       ]
     },
     {
       "id": "app002",
-      "name": "Notion",
-      "developer": "Notion Labs Inc.",
-      "thumbnail": "https://i.ibb.co/W0Md4Vg/notion-thumb.jpg",
-      "banner": "https://i.ibb.co/SsmGz6n/notion-banner.jpg",
-      "downloads": 10000000,
-      "category": "Productivity",
-      "rating": 4.6,
-      "description": "All-in-one workspace for notes, tasks, wikis, and databases. Great for organizing personal and team work.",
+      "name": "Duolingo",
+      "developer": "Duolingo Inc.",
+      "thumbnail": "https://i.ibb.co.com/7xd04WBq/Duolingo-thumbnail.png",
+      "banner": "https://i.ibb.co.com/bgYqnXXH/Duolingo-Banner.png",
+      "downloads": 50000000,
+      "category": "Education",
+      "rating": 4.7,
+      "description": "Learn languages for free with Duolingo. Practice speaking, reading, listening, and writing with fun, bite-sized lessons.",
       "features": [
-        "Drag and drop editor",
-        "Multiple views (Kanban, Table, List)",
-        "Real-time collaboration"
+        "Supports over 30 languages",
+        "Gamified learning",
+        "Daily goals and streaks"
       ],
       "reviews": [
         {
-          "user": "organizer_john",
-          "rating": 4,
-          "comment": "Helps me stay productive and on top of everything!"
+          "user": "polyglot_sara",
+          "rating": 5,
+          "comment": "Super fun way to learn new languages!"
         }
       ]
     },
     {
       "id": "app003",
-      "name": "Duolingo",
-      "developer": "Duolingo Inc.",
-      "thumbnail": "https://i.ibb.co/0ZL4bqh/duolingo-thumb.jpg",
-      "banner": "https://i.ibb.co/vBDrPsc/duolingo-banner.jpg",
-      "downloads": 50000000,
-      "category": "Education",
-      "rating": 4.7,
-      "description": "Learn languages in a fun and effective way. Practice speaking, reading, listening, and writing.",
+      "name": "Notion",
+      "developer": "Notion Labs Inc.",
+      "thumbnail": "https://i.ibb.co.com/pj6dcZPF/Notion-Thumbnail.png",
+      "banner": "https://i.ibb.co.com/pjWCcMc3/Notion-Banner.png",
+      "downloads": 10000000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Notion is an all-in-one workspace where you can write, plan, collaborate, and get organized.",
       "features": [
-        "Daily lessons",
-        "Gamified challenges",
-        "Wide range of languages"
+        "Customizable pages and templates",
+        "Team collaboration tools",
+        "Markdown support"
       ],
       "reviews": [
         {
-          "user": "linguafan",
-          "rating": 5,
-          "comment": "Best language app I've ever used!"
+          "user": "planner_guy",
+          "rating": 4,
+          "comment": "It changed the way I organize my projects and notes."
         }
       ]
     },
     {
       "id": "app004",
-      "name": "Asana",
-      "developer": "Asana Inc.",
-      "thumbnail": "https://i.ibb.co/tBJNs9s/asana-thumb.jpg",
-      "banner": "https://i.ibb.co/PmLjchJ/asana-banner.jpg",
-      "downloads": 5000000,
+      "name": "Trello",
+      "developer": "Atlassian",
+      "thumbnail": "https://i.ibb.co.com/Fq8JW3mZ/Trello-thumbnail.png",
+      "banner": "https://i.ibb.co.com/S4npJS79/Trello-Banner.png",
+      "downloads": 10000000,
       "category": "Productivity",
       "rating": 4.5,
-      "description": "Project and task management tool to boost your team's productivity.",
+      "description": "Trello helps teams move work forward with boards, lists, and cards. A flexible and visual way to manage tasks and projects.",
       "features": [
-        "Team project boards",
-        "Timeline and calendar views",
-        "Task assignment and tracking"
+        "Drag-and-drop interface",
+        "Custom workflows",
+        "Power-Ups for integrations"
       ],
       "reviews": [
         {
-          "user": "teamlead_mike",
-          "rating": 4,
-          "comment": "Great tool for managing tasks and keeping track of deadlines."
+          "user": "team_manager",
+          "rating": 5,
+          "comment": "Excellent for task management and team collaboration."
         }
       ]
     },
     {
       "id": "app005",
-      "name": "Among Us",
-      "developer": "Innersloth LLC",
-      "thumbnail": "https://i.ibb.co/KDnDrmM/amongus-thumb.jpg",
-      "banner": "https://i.ibb.co/L8ZKMnN/amongus-banner.jpg",
-      "downloads": 100000000,
-      "category": "Gaming",
-      "rating": 4.3,
-      "description": "Multiplayer party game of teamwork and betrayal. Find the imposter or deceive your friends!",
-      "features": [
-        "Online multiplayer",
-        "Customizable characters",
-        "Fun and social gameplay"
-      ],
-      "reviews": [
-        {
-          "user": "sneaky_sam",
-          "rating": 5,
-          "comment": "Hilarious and addictive game. So much fun with friends!"
-        }
-      ]
-    },
-    {
-      "id": "app006",
-      "name": "Forest",
-      "developer": "Seekrtech",
-      "thumbnail": "https://i.ibb.co/zZDZg0z/forest-thumb.jpg",
-      "banner": "https://i.ibb.co/Zfp2mZs/forest-banner.jpg",
-      "downloads": 10000000,
-      "category": "Productivity",
-      "rating": 4.7,
-      "description": "Stay focused by planting trees. The more you focus, the bigger your virtual forest grows.",
-      "features": [
-        "Focus timer",
-        "Real-tree planting via donations",
-        "Productivity stats"
-      ],
-      "reviews": [
-        {
-          "user": "zen_focus",
-          "rating": 5,
-          "comment": "Brilliant concept! Helps me avoid distractions."
-        }
-      ]
-    },
-    {
-      "id": "app007",
-      "name": "Khan Academy",
-      "developer": "Khan Academy",
-      "thumbnail": "https://i.ibb.co/zR9f1XG/khanacademy-thumb.jpg",
-      "banner": "https://i.ibb.co/kBB6wYr/khanacademy-banner.jpg",
-      "downloads": 15000000,
-      "category": "Education",
-      "rating": 4.9,
-      "description": "Free educational courses for students of all ages covering math, science, and more.",
-      "features": [
-        "Video lectures",
-        "Practice exercises",
-        "Progress tracking"
-      ],
-      "reviews": [
-        {
-          "user": "mathgeek99",
-          "rating": 5,
-          "comment": "Amazing content and it's free! Helped me a lot in school."
-        }
-      ]
-    },
-    {
-      "id": "app008",
       "name": "Genshin Impact",
       "developer": "HoYoverse",
-      "thumbnail": "https://i.ibb.co/kHgnswJ/genshin-thumb.jpg",
-      "banner": "https://i.ibb.co/N9Pfkk4/genshin-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/MxTPRwqs/Genshin-Impact-thumbnail.jpg",
+      "banner": "https://i.ibb.co.com/27gww153/Genshin-Impact-Banner.jpg",
       "downloads": 60000000,
       "category": "Gaming",
       "rating": 4.6,
-      "description": "An open-world action RPG game with stunning graphics and engaging combat.",
+      "description": "Genshin Impact is an open-world action RPG featuring a vast fantasy world and immersive elemental combat.",
       "features": [
-        "Expansive open world",
-        "Elemental combat system",
-        "Regular content updates"
+        "Massive open world",
+        "Character collection",
+        "Online co-op mode"
       ],
       "reviews": [
         {
           "user": "traveler_lee",
           "rating": 5,
-          "comment": "Beautiful game with deep lore and incredible gameplay."
+          "comment": "Stunning graphics and deep gameplay. Best mobile RPG!"
+        }
+      ]
+    },
+    {
+      "id": "app006",
+      "name": "Among Us",
+      "developer": "Innersloth",
+      "thumbnail": "https://i.ibb.co.com/jk6x2wVB/among-us-Thumnil.jpg",
+      "banner": "https://i.ibb.co.com/B53LvKcf/among-us-banner.jpg",
+      "downloads": 100000000,
+      "category": "Gaming",
+      "rating": 4.3,
+      "description": "Among Us is a party game of teamwork and betrayal. Work together — but beware of the Impostors!",
+      "features": [
+        "Online and local multiplayer",
+        "Custom skins and hats",
+        "Emergency meetings and voting"
+      ],
+      "reviews": [
+        {
+          "user": "sneaky_sam",
+          "rating": 5,
+          "comment": "So fun with friends! Always a blast trying to figure out who’s lying."
+        }
+      ]
+    },
+    {
+      "id": "app007",
+      "name": "Slack",
+      "developer": "Slack Technologies",
+      "thumbnail": "https://i.ibb.co.com/spK2bBGb/449769914-794996782768282-7376581937570946428-n.jpg",
+      "banner": "https://i.ibb.co.com/WNfym5YG/slack-Banner.png",
+      "downloads": 20000000,
+      "category": "Productivity",
+      "rating": 4.4,
+      "description": "Slack is the collaboration hub that brings the right people, information, and tools together to get work done.",
+      "features": [
+        "Channels for teams and projects",
+        "Integrations with Google, Zoom, etc.",
+        "File sharing and search"
+      ],
+      "reviews": [
+        {
+          "user": "remote_worker23",
+          "rating": 4,
+          "comment": "Essential for team communication, especially when remote."
+        }
+      ]
+    },
+    {
+      "id": "app008",
+      "name": "Quizlet",
+      "developer": "Quizlet Inc.",
+      "thumbnail": "https://i.ibb.co.com/ffwZfRy/quizlet-thumnil.jpg",
+      "banner": "https://i.ibb.co.com/Cpsf19Qh/qwizlet-Banner.png",
+      "downloads": 30000000,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Quizlet helps students practice and master whatever they’re learning with flashcards, games, and study tools.",
+      "features": [
+        "Create and share flashcards",
+        "AI-powered learning",
+        "Games like Match and Gravity"
+      ],
+      "reviews": [
+        {
+          "user": "student_xo",
+          "rating": 5,
+          "comment": "Great for memorizing vocab and studying on the go!"
         }
       ]
     }

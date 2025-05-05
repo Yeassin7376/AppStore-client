@@ -9,7 +9,7 @@ const RootLayout = () => {
             <header>
                 <Navbar></Navbar>
             </header>
-            <main className='min-h-screen'>
+            <main className='min-h-screen w-11/12 mx-auto'>
                 <Outlet></Outlet>
             </main>
             <footer>
