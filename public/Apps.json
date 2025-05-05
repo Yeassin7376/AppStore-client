@@ -1,0 +1,187 @@
+[
+    {
+      "id": "app001",
+      "name": "Programming Hero",
+      "developer": "Programming Hero Ltd.",
+      "thumbnail": "https://i.ibb.co/sWbb4Z5/programming-hero-thumb.jpg",
+      "banner": "https://i.ibb.co/vj5rT68/programming-hero-banner.jpg",
+      "downloads": 3500000,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Programming Hero is a fun and interactive way to learn programming. Whether you're a beginner or looking to brush up your skills, this app makes learning to code exciting and practical.",
+      "features": [
+        "Interactive coding lessons",
+        "Real-world projects",
+        "Gamified learning experience"
+      ],
+      "reviews": [
+        {
+          "user": "coder_nadia",
+          "rating": 5,
+          "comment": "Best app for beginners! The lessons are super easy to follow and engaging."
+        }
+      ]
+    },
+    {
+      "id": "app002",
+      "name": "Notion",
+      "developer": "Notion Labs Inc.",
+      "thumbnail": "https://i.ibb.co/W0Md4Vg/notion-thumb.jpg",
+      "banner": "https://i.ibb.co/SsmGz6n/notion-banner.jpg",
+      "downloads": 10000000,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "All-in-one workspace for notes, tasks, wikis, and databases. Great for organizing personal and team work.",
+      "features": [
+        "Drag and drop editor",
+        "Multiple views (Kanban, Table, List)",
+        "Real-time collaboration"
+      ],
+      "reviews": [
+        {
+          "user": "organizer_john",
+          "rating": 4,
+          "comment": "Helps me stay productive and on top of everything!"
+        }
+      ]
+    },
+    {
+      "id": "app003",
+      "name": "Duolingo",
+      "developer": "Duolingo Inc.",
+      "thumbnail": "https://i.ibb.co/0ZL4bqh/duolingo-thumb.jpg",
+      "banner": "https://i.ibb.co/vBDrPsc/duolingo-banner.jpg",
+      "downloads": 50000000,
+      "category": "Education",
+      "rating": 4.7,
+      "description": "Learn languages in a fun and effective way. Practice speaking, reading, listening, and writing.",
+      "features": [
+        "Daily lessons",
+        "Gamified challenges",
+        "Wide range of languages"
+      ],
+      "reviews": [
+        {
+          "user": "linguafan",
+          "rating": 5,
+          "comment": "Best language app I've ever used!"
+        }
+      ]
+    },
+    {
+      "id": "app004",
+      "name": "Asana",
+      "developer": "Asana Inc.",
+      "thumbnail": "https://i.ibb.co/tBJNs9s/asana-thumb.jpg",
+      "banner": "https://i.ibb.co/PmLjchJ/asana-banner.jpg",
+      "downloads": 5000000,
+      "category": "Productivity",
+      "rating": 4.5,
+      "description": "Project and task management tool to boost your team's productivity.",
+      "features": [
+        "Team project boards",
+        "Timeline and calendar views",
+        "Task assignment and tracking"
+      ],
+      "reviews": [
+        {
+          "user": "teamlead_mike",
+          "rating": 4,
+          "comment": "Great tool for managing tasks and keeping track of deadlines."
+        }
+      ]
+    },
+    {
+      "id": "app005",
+      "name": "Among Us",
+      "developer": "Innersloth LLC",
+      "thumbnail": "https://i.ibb.co/KDnDrmM/amongus-thumb.jpg",
+      "banner": "https://i.ibb.co/L8ZKMnN/amongus-banner.jpg",
+      "downloads": 100000000,
+      "category": "Gaming",
+      "rating": 4.3,
+      "description": "Multiplayer party game of teamwork and betrayal. Find the imposter or deceive your friends!",
+      "features": [
+        "Online multiplayer",
+        "Customizable characters",
+        "Fun and social gameplay"
+      ],
+      "reviews": [
+        {
+          "user": "sneaky_sam",
+          "rating": 5,
+          "comment": "Hilarious and addictive game. So much fun with friends!"
+        }
+      ]
+    },
+    {
+      "id": "app006",
+      "name": "Forest",
+      "developer": "Seekrtech",
+      "thumbnail": "https://i.ibb.co/zZDZg0z/forest-thumb.jpg",
+      "banner": "https://i.ibb.co/Zfp2mZs/forest-banner.jpg",
+      "downloads": 10000000,
+      "category": "Productivity",
+      "rating": 4.7,
+      "description": "Stay focused by planting trees. The more you focus, the bigger your virtual forest grows.",
+      "features": [
+        "Focus timer",
+        "Real-tree planting via donations",
+        "Productivity stats"
+      ],
+      "reviews": [
+        {
+          "user": "zen_focus",
+          "rating": 5,
+          "comment": "Brilliant concept! Helps me avoid distractions."
+        }
+      ]
+    },
+    {
+      "id": "app007",
+      "name": "Khan Academy",
+      "developer": "Khan Academy",
+      "thumbnail": "https://i.ibb.co/zR9f1XG/khanacademy-thumb.jpg",
+      "banner": "https://i.ibb.co/kBB6wYr/khanacademy-banner.jpg",
+      "downloads": 15000000,
+      "category": "Education",
+      "rating": 4.9,
+      "description": "Free educational courses for students of all ages covering math, science, and more.",
+      "features": [
+        "Video lectures",
+        "Practice exercises",
+        "Progress tracking"
+      ],
+      "reviews": [
+        {
+          "user": "mathgeek99",
+          "rating": 5,
+          "comment": "Amazing content and it's free! Helped me a lot in school."
+        }
+      ]
+    },
+    {
+      "id": "app008",
+      "name": "Genshin Impact",
+      "developer": "HoYoverse",
+      "thumbnail": "https://i.ibb.co/kHgnswJ/genshin-thumb.jpg",
+      "banner": "https://i.ibb.co/N9Pfkk4/genshin-banner.jpg",
+      "downloads": 60000000,
+      "category": "Gaming",
+      "rating": 4.6,
+      "description": "An open-world action RPG game with stunning graphics and engaging combat.",
+      "features": [
+        "Expansive open world",
+        "Elemental combat system",
+        "Regular content updates"
+      ],
+      "reviews": [
+        {
+          "user": "traveler_lee",
+          "rating": 5,
+          "comment": "Beautiful game with deep lore and incredible gameplay."
+        }
+      ]
+    }
+  ]
+  
