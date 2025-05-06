@@ -182,6 +182,190 @@
           "comment": "Great for memorizing vocab and studying on the go!"
         }
       ]
-    }
+    },
+      {
+        "id": "app009",
+        "name": "MyFitnessPal",
+        "developer": "Under Armour",
+        "thumbnail": "https://i.ibb.co/yRPwMPC/myfitnesspal-thumb.jpg",
+        "banner": "https://i.ibb.co/J7wSvw7/myfitnesspal-banner.jpg",
+        "downloads": 80000000,
+        "category": "Health",
+        "rating": 4.7,
+        "description": "Track calories, log meals, and stay on top of your fitness goals with MyFitnessPal.",
+        "features": [
+          "Extensive food database",
+          "Barcode scanner",
+          "Exercise and calorie tracking"
+        ],
+        "reviews": [
+          {
+            "user": "fit_jess",
+            "rating": 5,
+            "comment": "This app helped me lose 20 pounds! Super easy to use."
+          }
+        ]
+      },
+      {
+        "id": "app010",
+        "name": "Headspace",
+        "developer": "Headspace Inc.",
+        "thumbnail": "https://i.ibb.co/N7qZ6gx/headspace-thumb.jpg",
+        "banner": "https://i.ibb.co/z4QJ3r9/headspace-banner.jpg",
+        "downloads": 65000000,
+        "category": "Health",
+        "rating": 4.8,
+        "description": "Relax, focus, and sleep better with guided meditations from Headspace.",
+        "features": [
+          "Meditation courses",
+          "Sleep stories",
+          "Focus music and sounds"
+        ],
+        "reviews": [
+          {
+            "user": "calm_mind",
+            "rating": 5,
+            "comment": "Transformed my mental health. A must-have app."
+          }
+        ]
+      },
+      {
+        "id": "app011",
+        "name": "Nike Training Club",
+        "developer": "Nike, Inc.",
+        "thumbnail": "https://i.ibb.co/XVXNwrG/nike-thumb.jpg",
+        "banner": "https://i.ibb.co/zrC2HDw/nike-banner.jpg",
+        "downloads": 30000000,
+        "category": "Health",
+        "rating": 4.6,
+        "description": "Free workouts and fitness programs from Nike’s top trainers.",
+        "features": [
+          "Strength, endurance, yoga",
+          "Trainer-led videos",
+          "Goal-based plans"
+        ],
+        "reviews": [
+          {
+            "user": "gym_grind",
+            "rating": 4,
+            "comment": "Awesome workouts without needing a gym membership."
+          }
+        ]
+      },
+      {
+        "id": "app012",
+        "name": "Water Reminder",
+        "developer": "Leap Fitness Group",
+        "thumbnail": "https://i.ibb.co/tZnS9Mv/waterreminder-thumb.jpg",
+        "banner": "https://i.ibb.co/SBrBDyb/waterreminder-banner.jpg",
+        "downloads": 15000000,
+        "category": "Health",
+        "rating": 4.7,
+        "description": "Stay hydrated with automatic water intake tracking and reminders.",
+        "features": [
+          "Custom drink targets",
+          "Hydration charts",
+          "Smart reminders"
+        ],
+        "reviews": [
+          {
+            "user": "healthy_habits",
+            "rating": 5,
+            "comment": "Simple but so effective. I drink way more water now."
+          }
+        ]
+      },
+      {
+        "id": "app013",
+        "name": "Sleep Cycle",
+        "developer": "Sleep Cycle AB",
+        "thumbnail": "https://i.ibb.co/7Cb8Hp9/sleepcycle-thumb.jpg",
+        "banner": "https://i.ibb.co/tYjgbYm/sleepcycle-banner.jpg",
+        "downloads": 10000000,
+        "category": "Health",
+        "rating": 4.5,
+        "description": "Smart alarm clock that tracks your sleep patterns and wakes you in your lightest phase.",
+        "features": [
+          "Sleep analysis",
+          "Smart wake-up",
+          "Snore detection"
+        ],
+        "reviews": [
+          {
+            "user": "dreamer_dan",
+            "rating": 4,
+            "comment": "Wakes me up feeling refreshed, not groggy."
+          }
+        ]
+      },
+      {
+        "id": "app014",
+        "name": "Call of Duty: Mobile",
+        "developer": "Activision",
+        "thumbnail": "https://i.ibb.co/XCtDk8V/cod-thumb.jpg",
+        "banner": "https://i.ibb.co/jZZnT7F/cod-banner.jpg",
+        "downloads": 100000000,
+        "category": "Gaming",
+        "rating": 4.7,
+        "description": "Intense multiplayer and battle royale shooter from the Call of Duty franchise.",
+        "features": [
+          "Multiplayer and Battle Royale",
+          "Iconic maps and weapons",
+          "Ranked and casual modes"
+        ],
+        "reviews": [
+          {
+            "user": "fps_king",
+            "rating": 5,
+            "comment": "Console-level gameplay on mobile!"
+          }
+        ]
+      },
+      {
+        "id": "app015",
+        "name": "Clash Royale",
+        "developer": "Supercell",
+        "thumbnail": "https://i.ibb.co/3RjFXZB/clash-thumb.jpg",
+        "banner": "https://i.ibb.co/vxgMQZJ/clash-banner.jpg",
+        "downloads": 50000000,
+        "category": "Gaming",
+        "rating": 4.5,
+        "description": "Real-time PvP battles with strategy, cards, and your favorite Clash characters.",
+        "features": [
+          "Collect cards and build decks",
+          "Battle players in real time",
+          "Clans and tournaments"
+        ],
+        "reviews": [
+          {
+            "user": "strategist_max",
+            "rating": 4,
+            "comment": "Addictive and competitive — I love it!"
+          }
+        ]
+      },
+      {
+        "id": "app016",
+        "name": "Subway Surfers",
+        "developer": "SYBO Games",
+        "thumbnail": "https://i.ibb.co/MZZS3sb/subway-thumb.jpg",
+        "banner": "https://i.ibb.co/xsNm9Q2/subway-banner.jpg",
+        "downloads": 200000000,
+        "category": "Gaming",
+        "rating": 4.6,
+        "description": "Join the endless running fun and escape the inspector on colorful city tracks.",
+        "features": [
+          "Endless runner gameplay",
+          "Colorful graphics",
+          "Power-ups and unlockables"
+        ],
+        "reviews": [
+          {
+            "user": "runner_girl",
+            "rating": 5,
+            "comment": "Classic and fun! Never gets old."
+          }
+        ]
+      }
   ]
   

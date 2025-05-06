@@ -1,12 +1,17 @@
-import React from 'react';
+import React, { useContext } from 'react';
 import { Link, NavLink } from 'react-router';
-import appImg from '../assets/appstore.png'
+import appImg from '../../assets/appstore.png'
+import { AuthContext } from '../../Provider/Authprovider';
+
 
 const Navbar = () => {
 
+  const {user, email} = useContext(AuthContext)
+
     const links = <>
-        <li><NavLink>Item 1</NavLink></li>
-        <li><NavLink>Item 3</NavLink></li>
+        <li><NavLink to='/'>Apps</NavLink></li>
+        <li><NavLink>My Profile</NavLink></li>
+        <li><NavLink>Register</NavLink></li>
     </>
 
     return (
@@ -33,7 +38,8 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <Link className="btn">Login</Link>
+    
+    <Link to='/login' className="btn">Login</Link>
   </div>
 </div>
     );

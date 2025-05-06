@@ -1,7 +1,7 @@
 import React from 'react';
-import Navbar from '../Header/Navbar';
+import Navbar from '../Components/Header/Navbar';
 import { Outlet } from 'react-router';
-import Footer from '../Footer/Footer';
+import Footer from '../Components/Footer/Footer';
 
 const RootLayout = () => {
     return (

@@ -5,7 +5,7 @@ import { FaStarHalfStroke } from "react-icons/fa6";
 const AppCard = ({ singleApp }) => {
   return (
     <div>
-      <div className="w-full p-6 rounded-md shadow-md bg-gray-900 text-gray-50">
+      <div className="w-full p-6 rounded-md shadow-md bg-base-100 hover:bg-blue-50 ">
         <img
           src={singleApp.thumbnail}
           alt=""
@@ -20,7 +20,7 @@ const AppCard = ({ singleApp }) => {
           </span>
         </div>
         <div className="flex gap-5 items-center">
-          <h2>{singleApp.downloads}</h2> <FaDownload></FaDownload>
+          <h2 className="text-xl font-bold">{singleApp.downloads}</h2> <FaDownload size={20}></FaDownload>
         </div>
       </div>
     </div>
