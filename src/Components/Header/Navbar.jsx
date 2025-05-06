@@ -6,7 +6,7 @@ import { AuthContext } from '../../Provider/Authprovider';
 
 const Navbar = () => {
 
-  const {user, email} = useContext(AuthContext)
+  const { email} = useContext(AuthContext)
 
     const links = <>
         <li><NavLink to='/'>Apps</NavLink></li>
@@ -38,7 +38,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    
+    {email}
     <Link to='/login' className="btn">Login</Link>
   </div>
 </div>
