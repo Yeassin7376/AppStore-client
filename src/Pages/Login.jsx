@@ -1,10 +1,25 @@
-import React from 'react';
+import React, { useContext } from 'react';
 import { Link } from 'react-router';
+import { AuthContext } from '../Provider/Authprovider';
 
 const Login = () => {
 
+  const {loginUser} = useContext(AuthContext)
+
     const handleLogin = e =>{
         e.preventDefault()
+        const from = e.target;
+        const email = from.email.value;
+        const password = from.password.value;
+
+        loginUser(email, password)
+          .then((result) => {
+            console.log(result.user)
+            alert("user login successful")
+          }).catch((error) => {
+            console.log(error);
+            
+          });
     }
 
     return (

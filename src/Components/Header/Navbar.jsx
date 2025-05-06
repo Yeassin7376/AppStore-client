@@ -6,7 +6,19 @@ import { AuthContext } from '../../Provider/Authprovider';
 
 const Navbar = () => {
 
-  const { email} = useContext(AuthContext)
+  const { user, userLogOut} = useContext(AuthContext)
+  console.log(user);
+
+  const handleLogout =() =>{
+    userLogOut()
+      .then(() => {
+        alert("user logout successful")
+      }).catch((error) => {
+        console.log(error);
+        
+      });
+  }
+  
 
     const links = <>
         <li><NavLink to='/'>Apps</NavLink></li>
@@ -37,9 +49,12 @@ const Navbar = () => {
       {links}
     </ul>
   </div>
-  <div className="navbar-end">
-    {email}
-    <Link to='/login' className="btn">Login</Link>
+  <div className="navbar-end flex items-center gap-5">
+    { user && user?.email}
+    {
+      user ? <button onClick={handleLogout} className='btn'>Logout</button> : <Link to='/login' className="btn">Login</Link>
+    }
+    
   </div>
 </div>
     );
