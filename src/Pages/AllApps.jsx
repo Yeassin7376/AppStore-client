@@ -5,7 +5,7 @@ import AppCard from "../Components/AppCard";
 
 const AllApps = () => {
   const data = useLoaderData();
-  console.log(data);
+  // console.log(data);
 
   const topRatedApps = [...data]
     .sort((a, b) => b.rating - a.rating)
@@ -26,16 +26,17 @@ const AllApps = () => {
     (app) => app.category.toLowerCase() == ("Gaming").toLocaleLowerCase()
   );
 
-  console.log(productiveApps);
+  // console.log(productiveApps);
 
   return (
     <div>
+      {/* Slider */}
       <div className="mt-10">
         <PromotionSlider></PromotionSlider>
       </div>
 
       {/* Trending Apps section */}
-      <div className="my-12 p-6 border-2 border-gray-300 rounded-3xl">
+      <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Trending Apps</h2>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {topRatedApps.map((singleApp) => (
@@ -44,7 +45,7 @@ const AllApps = () => {
         </div>
       </div>
       {/* productivity Apps section */}
-      <div className="my-12 p-6 border-2 border-gray-300 rounded-3xl">
+      <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Productivity Apps</h2>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {productiveApps.map((singleApp) => (
@@ -53,7 +54,7 @@ const AllApps = () => {
         </div>
       </div>
       {/* Educational Apps section */}
-      <div className="my-12 p-6 border-2 border-gray-300 rounded-3xl">
+      <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Educational Apps</h2>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {educationalApps.map((singleApp) => (
@@ -62,7 +63,7 @@ const AllApps = () => {
         </div>
       </div>
       {/* Healthcare Apps section */}
-      <div className="my-12 p-6 border-2 border-gray-300 rounded-3xl">
+      <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Healthcare Apps</h2>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {healthcareApps.map((singleApp) => (
@@ -71,7 +72,7 @@ const AllApps = () => {
         </div>
       </div>
       {/* Gaming Apps section */}
-      <div className="my-12 p-6 border-2 border-gray-300 rounded-3xl">
+      <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Gaming Apps</h2>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {gamingApps.map((singleApp) => (

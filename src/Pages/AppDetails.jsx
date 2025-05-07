@@ -72,18 +72,18 @@ const AppDetails = () => {
         </div>
       </div>
 
-      <div className="my-10 flex flex-col md:flex-row  md:w-10/12 mx-auto gap-5 bg-amber-50">
-        <div className="border-2 flex-1/2 border-amber-100 rounded-2xl p-4 md:p-5 lg:p-7">
+      <div className="my-10 flex flex-col md:flex-row  md:w-10/12 mx-auto gap-5">
+        <div className="border-2 flex-1/2 border-amber-100 rounded-2xl p-4 md:p-5 lg:p-7 bg-amber-50">
           <h1 className="text-2xl md:text-3xl font-bold">
             Ratings and reviews
           </h1>
           <hr className="my-4 md:my-5 border-[1px] border-gray-200" />
 
           {reviews.map((review, index) => (
-            <div key={index} className="bg-gray-50 p-4  rounded-2xl">
+            <div key={index} className="bg-gray-50 p-4  rounded-2xl my-5">
               <div className="flex justify-between items-center">
                 <h3>@ {review.user}</h3>
-                <p className="flex items-center">
+                <p className="flex items-center gap-1">
                   {review.rating} <FaStarHalfStroke></FaStarHalfStroke>
                 </p>
               </div>
