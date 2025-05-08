@@ -1,4 +1,4 @@
-import React, { useContext } from "react";
+import React, { useContext, useEffect } from "react";
 import { AuthContext } from "../Provider/Authprovider";
 
 const Profile = () => {
@@ -18,6 +18,10 @@ const Profile = () => {
         });
  console.log(user)
   };
+
+  useEffect(()=>{
+    document.title = "App Store | Profile"
+  })
 
   return (
     <div className="flex justify-center flex-col items-center">

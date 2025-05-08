@@ -24,6 +24,9 @@ const Navbar = () => {
       <li>
         <NavLink to="/">Apps</NavLink>
       </li>
+      <li>
+        <NavLink to="/games">Games</NavLink>
+      </li>
 
       {user && (
         <li>

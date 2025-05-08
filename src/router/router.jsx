@@ -8,6 +8,7 @@ import PrivateRouter from "../Provider/PrivateRouter";
 import Loading from "../Components/Loading/Loading";
 import Profile from "../Pages/Profile";
 import ErrorPage from "../Pages/ErrorPage";
+import Games from "../Pages/Games";
 
 
 const router = createBrowserRouter([
@@ -28,6 +29,12 @@ const router = createBrowserRouter([
             {
                 path:'/register',
                 Component:Register
+            },
+            {
+                path:'/games',
+                Component:Games,
+                loader: () => fetch('/Apps.json'), 
+                hydrateFallbackElement: <Loading></Loading>
             },
             {
                 path:'/appDetails/:id',

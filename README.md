@@ -1,12 +1,31 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# AppStore 
 
-Currently, two official plugins are available:
+## Project Theme
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The project focuses on creating an AppStore Platform that allows users to discover, install, and review apps tailored to their interests. The platform offers Trending Apps, Categorized Browsing, and User Reviews.  The goal is to deliver user-centric appstore that promotes engagement and simplifies app management.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Deployment
+
+The project has been deployed in firebase
+
+### live link
+link: [AppStore](https://example.com)
+
+
+##  npm packages
+
+npm packages i have used in my project 
+
+[react-router](https://reactrouter.com/start/data/installation)
+
+[react-icons](https://www.npmjs.com/package/react-icons)
+
+[react-slick](https://www.npmjs.com/package/react-slick) 
+
+[react-hot-toast](https://react-hot-toast.com/)
+
+[@tailwindcss/vite](https://tailwindcss.com/docs/installation/using-vite)
+
+    

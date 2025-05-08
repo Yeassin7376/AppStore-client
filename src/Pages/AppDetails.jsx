@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import { FaStarHalfStroke } from "react-icons/fa6";
 import { useLoaderData, useParams } from "react-router";
 import RatingInput from "../Components/RatingInput ";
@@ -35,6 +35,10 @@ const AppDetails = () => {
     description,
     features,
   } = theApp;
+
+  useEffect(()=>{
+      document.title = `App Store | ${name}` 
+    })
 
   return (
     <div>
