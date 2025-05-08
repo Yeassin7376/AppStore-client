@@ -4,7 +4,7 @@ import { AuthContext } from "../Provider/Authprovider";
 import toast from "react-hot-toast";
 
 const Register = () => {
-  const { createUser, setUser, googleLogin } = useContext(AuthContext);
+  const { createUser, setUser, googleLogin, updateUser} = useContext(AuthContext);
   const navigate = useNavigate();
   const location = useLocation();
   console.log(location);
@@ -14,21 +14,27 @@ const Register = () => {
     const from = e.target;
     const name = from.name.value;
     const photo = from.photoUrl.value;
-    const email = from.email.value;
     const password = from.password.value;
+    const email = from.email.value;
 
     // console.log(name, photo, email, password);
 
     createUser(email, password)
       .then((result) => {
-        // console.log(result.user)
         const user = result.user;
-        setUser(user);
-        alert("user created successful");
-        navigate(`${location.state ? location.state : "/"}`);
+        updateUser({displayName:name, photoURL:photo})
+          .then(() => {
+            setUser({...user, displayName:name, photoURL:photo})
+            toast.success("user created successful");
+            navigate(`${location.state ? location.state : "/"}`);
+          }).catch((err) => {
+            console.log(err);
+            setUser(user);
+          });
+        
       })
       .catch((error) => {
-        console.log(error);
+        toast.error(error.code);
       });
   };
 
@@ -37,6 +43,7 @@ const Register = () => {
     googleLogin()
       .then((result) => {
         toast.success('user logged in')
+        
         navigate(`${location.state ? location.state : '/'}`)
       }).catch((err) => {
         toast.error(err.code)
@@ -107,9 +114,10 @@ const Register = () => {
               </svg>
               <input
                 type="password"
+                name="password"
                 required
                 placeholder="Password"
-                minlength="8"
+                minlength="6"
                 pattern="(?=.*[a-z])(?=.*[A-Z]).{6,}"
                 title="Must be more than 6 characters, including lowercase letter, uppercase letter"
               />

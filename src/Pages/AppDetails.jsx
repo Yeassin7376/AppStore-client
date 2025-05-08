@@ -3,6 +3,8 @@ import { FaStarHalfStroke } from "react-icons/fa6";
 import { useLoaderData, useParams } from "react-router";
 import RatingInput from "../Components/RatingInput ";
 import { AuthContext } from "../Provider/Authprovider";
+import toast from "react-hot-toast";
+import swal from 'sweetalert';
 
 const AppDetails = () => {
   const data = useLoaderData();
@@ -10,7 +12,8 @@ const AppDetails = () => {
 
   const [ratings, setRatings] = useState(0);
   const [comment, setComment] = useState("");
-
+  const [install, setInstall] = useState(false);
+  const [isInstalled, setIsInstalled] = useState(false)
   
 
   const { id } = useParams();
@@ -78,7 +81,12 @@ const AppDetails = () => {
             {description}
           </p>
           <div className="card-actions justify-end">
-            <button className="btn btn-primary">Install</button>
+            <button
+              onClick={()=>{
+                setInstall(!install)
+                setIsInstalled(true)
+              }}
+              className="btn btn-primary">{install ? "Uninstall" : "Install"}</button>
           </div>
         </div>
       </div>
@@ -94,9 +102,12 @@ const AppDetails = () => {
             {/* Open the modal using document.getElementById('ID').showModal() method */}
             <button
               className="btn bg-amber-200 justify-end"
-              onClick={() => document.getElementById("my_modal_5").showModal()}
+              onClick={() => {
+                isInstalled ? document.getElementById("my_modal_5").showModal()
+                            : toast.error("please install our app first")
+              }}
             >
-              Reviews
+              Review
             </button>
             <dialog
               id="my_modal_5"
@@ -131,7 +142,8 @@ const AppDetails = () => {
                         setNewReviewList([...newReviewList, newReview])
                         console.log(newReviewList)
                         setRatings(0);
-                        setComment('')                
+                        setComment('')
+                        swal("Review added", "Thanks for your review!", "success");               
                       }}
                       className="btn">Submit Review</button>
                   </form>
@@ -153,6 +165,7 @@ const AppDetails = () => {
             </div>
           ))}
         </div>
+
         <div className="border-2 flex-1/2 border-amber-100 rounded-2xl p-4 md:p-5 lg:p-7 bg-amber-50">
           <h1 className="text-2xl md:text-3xl font-bold">Features</h1>
           <hr className="my-4 md:my-6 border-[1px] border-gray-200" />

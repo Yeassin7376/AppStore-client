@@ -7,6 +7,7 @@ import AppDetails from "../Pages/AppDetails";
 import PrivateRouter from "../Provider/PrivateRouter";
 import Loading from "../Components/Loading/Loading";
 import Profile from "../Pages/Profile";
+import ErrorPage from "../Pages/ErrorPage";
 
 
 const router = createBrowserRouter([
@@ -52,7 +53,7 @@ const router = createBrowserRouter([
     },
     {
         path:'/*',
-        element: <p>error:404</p>
+        element: <ErrorPage></ErrorPage>
     }
 ])
 
