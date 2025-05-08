@@ -1,17 +1,26 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import { FaStarHalfStroke } from "react-icons/fa6";
 import { useLoaderData, useParams } from "react-router";
 import RatingInput from "../Components/RatingInput ";
+import { AuthContext } from "../Provider/Authprovider";
 
 const AppDetails = () => {
   const data = useLoaderData();
+  const {user} = useContext(AuthContext)
 
-  const [ratings, setRatings] = useState(0); 
+  const [ratings, setRatings] = useState(0);
+  const [comment, setComment] = useState("");
+
+  
 
   const { id } = useParams();
 
   const theApp = data.find((app) => app.id == id);
-  // console.log(theApp);
+
+  const [newReviewList, setNewReviewList] = useState(theApp.reviews || [])
+  console.log(newReviewList)
+
+
   const {
     name,
     developer,
@@ -22,7 +31,6 @@ const AppDetails = () => {
     rating,
     description,
     features,
-    reviews,
   } = theApp;
 
   return (
@@ -96,21 +104,43 @@ const AppDetails = () => {
             >
               <div className="modal-box bg-blue-400">
                 <h3 className="font-bold text-xl">Your rating</h3>
-                <RatingInput setRatings={setRatings} ratings={ratings}></RatingInput>
-                <p className="py-4">
+                <RatingInput
+                  setRatings={setRatings}
+                  ratings={ratings}
+                ></RatingInput>
+                {/* <p className="py-4">
                   Press ESC key or click the button below to close {ratings}
-                </p>
+                </p> */}
+                <textarea
+                  className="border border-gray-600 w-full h-30 my-5"
+                  name="comment"
+                  placeholder="Write your comment here...."
+                  value={comment}
+                  onChange={(e) => setComment(e.target.value)}
+                ></textarea>
                 <div className="modal-action">
                   <form method="dialog">
                     {/* if there is a button in form, it will close the modal */}
-                    <button className="btn">Submit</button>
+                    <button
+                      onClick={()=>{
+                        const newReview = {
+                          user: user.email,
+                          rating: ratings,
+                          comment: comment
+                        }
+                        setNewReviewList([...newReviewList, newReview])
+                        console.log(newReviewList)
+                        setRatings(0);
+                        setComment('')                
+                      }}
+                      className="btn">Submit Review</button>
                   </form>
                 </div>
               </div>
             </dialog>
           </div>
 
-          {reviews.map((review, index) => (
+          {newReviewList.map((review, index) => (
             <div key={index} className="bg-gray-100 p-4  rounded-2xl my-5">
               <div className="flex justify-between items-center">
                 <h3>@ {review.user}</h3>
