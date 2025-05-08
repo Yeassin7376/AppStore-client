@@ -1,15 +1,18 @@
-import React, { useContext, useState } from 'react';
+import React, { useContext, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Provider/Authprovider';
 import toast from 'react-hot-toast';
+import swal from 'sweetalert';
 
 const Login = () => {
   const [error, setError] = useState('');
 
-  const {loginUser, googleLogin} = useContext(AuthContext)
+  const {loginUser, googleLogin, forgetPassword} = useContext(AuthContext)
   const navigate = useNavigate();
   const location = useLocation();
   console.log(location);
+  const emailRef = useRef()
+  // console.log(emailRef)
   
     // login with email and password
     const handleLogin = e =>{
@@ -43,6 +46,17 @@ const Login = () => {
         });
     }
 
+    // forget password
+    const handleForgot = () =>{;
+      
+      forgetPassword(emailRef.current.value)
+       .then(() => {
+        swal(" Password reset email sent!", " Please check your email", "success");
+       }).catch((err) => {
+        toast.error(err.code)
+       });
+    }
+
     return (
         <div className="flex justify-center min-h-screen items-center">
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
@@ -52,12 +66,12 @@ const Login = () => {
 
             {/* email */}
             <label className="label">Email</label>
-            <input type="email" name="email" className="input" placeholder="Email" required/>
+            <input type="email" name="email" ref={emailRef} className="input" placeholder="Email" required/>
 
             {/* password */}
             <label className="label">Password</label>
             <input type="password" name="password" className="input" placeholder="Password" required/>
-            <div>
+            <div onClick={handleForgot}>
               <a className="link link-hover mb-3">Forgot password?</a>
             </div>
             {error && <p className="text-red-500">{error}</p>}

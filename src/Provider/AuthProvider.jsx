@@ -1,5 +1,5 @@
 import React, { createContext, useEffect, useState } from 'react';
-import { createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
+import { createUserWithEmailAndPassword, getAuth, GoogleAuthProvider, onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import app from '../firebase/firebase.config';
 
 export const AuthContext = createContext()
@@ -35,6 +35,10 @@ const Authprovider = ({children}) => {
         return signOut(auth)
     }
 
+    const forgetPassword = (email) =>{
+        return sendPasswordResetEmail (auth, email)
+    }
+
     useEffect(()=>{
         const unsubscribe = onAuthStateChanged(auth, (currentUser)=>{
             setUser(currentUser)
@@ -54,6 +58,7 @@ const Authprovider = ({children}) => {
         loginUser,
         updateUser,
         userLogOut,
+        forgetPassword,
         loading
     }
 
