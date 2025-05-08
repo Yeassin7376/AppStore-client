@@ -2,17 +2,18 @@ import React, { useContext } from 'react';
 import { Link, NavLink } from 'react-router';
 import appImg from '../../assets/appstore.png'
 import { AuthContext } from '../../Provider/Authprovider';
+import toast from 'react-hot-toast';
 
 
 const Navbar = () => {
 
   const { user, userLogOut} = useContext(AuthContext)
-  console.log(user);
+  // console.log(user);
 
   const handleLogout =() =>{
     userLogOut()
       .then(() => {
-        alert("user logout successful")
+        toast.success("User Logged Out Successful")
       }).catch((error) => {
         console.log(error);
         
@@ -22,8 +23,11 @@ const Navbar = () => {
 
     const links = <>
         <li><NavLink to='/'>Apps</NavLink></li>
-        <li><NavLink>My Profile</NavLink></li>
-        <li><NavLink>Register</NavLink></li>
+
+        {
+          user && <li><NavLink to='/profile'>My Profile</NavLink></li>
+        }
+        
     </>
 
     return (

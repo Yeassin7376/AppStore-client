@@ -6,7 +6,7 @@ import { Link } from "react-router";
 const AppCard = ({ singleApp }) => {
   return (
     <Link to={`/appDetails/${singleApp.id}`}>
-      <div className="w-full p-3 rounded-md shadow-md bg-base-100 hover:bg-blue-50 ">
+      <div className="w-full p-3 md:p-5 rounded-md shadow-md bg-base-100 hover:bg-blue-50 ">
         <img
           src={singleApp.thumbnail}
           alt=""

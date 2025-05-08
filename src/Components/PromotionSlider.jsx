@@ -8,7 +8,7 @@ const promoAppPromise = fetch("/PromotionApps.json").then((res) => res.json());
 
 const PromotionSlider = () => {
   const apps = use(promoAppPromise);
-  console.log(apps);
+  // console.log(apps);
 
   let settings = {
     dots: true,

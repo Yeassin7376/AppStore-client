@@ -38,6 +38,7 @@ const AllApps = () => {
       {/* Trending Apps section */}
       <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Trending Apps</h2>
+        <hr className="mb-8 border-t border-gray-300"/>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {topRatedApps.map((singleApp) => (
             <AppCard key={singleApp.id} singleApp={singleApp}></AppCard>
@@ -47,6 +48,7 @@ const AllApps = () => {
       {/* productivity Apps section */}
       <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Productivity Apps</h2>
+        <hr className="mb-8 border-t border-gray-300"/>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {productiveApps.map((singleApp) => (
             <AppCard key={singleApp.id} singleApp={singleApp}></AppCard>
@@ -56,6 +58,7 @@ const AllApps = () => {
       {/* Educational Apps section */}
       <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Educational Apps</h2>
+        <hr className="mb-8 border-t border-gray-300"/>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {educationalApps.map((singleApp) => (
             <AppCard key={singleApp.id} singleApp={singleApp}></AppCard>
@@ -65,6 +68,7 @@ const AllApps = () => {
       {/* Healthcare Apps section */}
       <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Healthcare Apps</h2>
+        <hr className="mb-8 border-t border-gray-300"/>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {healthcareApps.map((singleApp) => (
             <AppCard key={singleApp.id} singleApp={singleApp}></AppCard>
@@ -74,6 +78,7 @@ const AllApps = () => {
       {/* Gaming Apps section */}
       <div className="my-12 p-4 md:p-6 border-2 border-gray-300 rounded-3xl">
         <h2 className="mb-8 text-4xl font-bold">Gaming Apps</h2>
+        <hr className="mb-8 border-t border-gray-300"/>
         <div className="cardContainer grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {gamingApps.map((singleApp) => (
             <AppCard key={singleApp.id} singleApp={singleApp}></AppCard>

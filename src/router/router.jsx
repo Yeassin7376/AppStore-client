@@ -4,6 +4,9 @@ import AllApps from "../Pages/AllApps";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
 import AppDetails from "../Pages/AppDetails";
+import PrivateRouter from "../Provider/PrivateRouter";
+import Loading from "../Components/Loading/Loading";
+import Profile from "../Pages/Profile";
 
 
 const router = createBrowserRouter([
@@ -15,7 +18,7 @@ const router = createBrowserRouter([
                 index:true,
                 Component:AllApps,
                 loader: () => fetch('/Apps.json'), 
-                hydrateFallbackElement: <p>loading</p>
+                hydrateFallbackElement: <Loading></Loading>
             },
             {
                 path:'/login',
@@ -27,12 +30,29 @@ const router = createBrowserRouter([
             },
             {
                 path:'/appDetails/:id',
-                Component:AppDetails,
+                element:(
+                    <PrivateRouter>
+                        <AppDetails></AppDetails>
+                    </PrivateRouter>
+                ),
                 loader: () => fetch('/Apps.json'),
-                hydrateFallbackElement: <p>loading</p>
+                hydrateFallbackElement: <Loading></Loading>
             },
+            {
+                path:'/profile',
+                element:(
+                    <PrivateRouter>
+                        <Profile></Profile>
+                    </PrivateRouter>
+                )
+            }
+           
 
         ]
+    },
+    {
+        path:'/*',
+        element: <p>error:404</p>
     }
 ])
 

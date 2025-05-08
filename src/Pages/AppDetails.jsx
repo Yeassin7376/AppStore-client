@@ -1,14 +1,17 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaStarHalfStroke } from "react-icons/fa6";
 import { useLoaderData, useParams } from "react-router";
+import RatingInput from "../Components/RatingInput ";
 
 const AppDetails = () => {
   const data = useLoaderData();
 
+  const [ratings, setRatings] = useState(0); 
+
   const { id } = useParams();
 
   const theApp = data.find((app) => app.id == id);
-  console.log(theApp);
+  // console.log(theApp);
   const {
     name,
     developer,
@@ -79,15 +82,43 @@ const AppDetails = () => {
           </h1>
           <hr className="my-4 md:my-5 border-[1px] border-gray-200" />
 
+          <div className="flex justify-end">
+            {/* Open the modal using document.getElementById('ID').showModal() method */}
+            <button
+              className="btn bg-amber-200 justify-end"
+              onClick={() => document.getElementById("my_modal_5").showModal()}
+            >
+              Reviews
+            </button>
+            <dialog
+              id="my_modal_5"
+              className="modal modal-bottom sm:modal-middle"
+            >
+              <div className="modal-box bg-blue-400">
+                <h3 className="font-bold text-xl">Your rating</h3>
+                <RatingInput setRatings={setRatings} ratings={ratings}></RatingInput>
+                <p className="py-4">
+                  Press ESC key or click the button below to close {ratings}
+                </p>
+                <div className="modal-action">
+                  <form method="dialog">
+                    {/* if there is a button in form, it will close the modal */}
+                    <button className="btn">Submit</button>
+                  </form>
+                </div>
+              </div>
+            </dialog>
+          </div>
+
           {reviews.map((review, index) => (
-            <div key={index} className="bg-gray-50 p-4  rounded-2xl my-5">
+            <div key={index} className="bg-gray-100 p-4  rounded-2xl my-5">
               <div className="flex justify-between items-center">
                 <h3>@ {review.user}</h3>
                 <p className="flex items-center gap-1">
                   {review.rating} <FaStarHalfStroke></FaStarHalfStroke>
                 </p>
               </div>
-              <hr className="border-[1px] border-gray-300 my-3"/>
+              <hr className="border-[1px] border-gray-300 my-3" />
               <p className="mb-5 mt-4 text-gray-500">{review.comment}</p>
             </div>
           ))}
@@ -96,8 +127,10 @@ const AppDetails = () => {
           <h1 className="text-2xl md:text-3xl font-bold">Features</h1>
           <hr className="my-4 md:my-6 border-[1px] border-gray-200" />
 
-          {features.map((f) => (
-            <p className="text-xl text-gray-400 mb-2.5">{f}</p>
+          {features.map((f, index) => (
+            <p key={index} className="text-xl text-gray-400 mb-2.5">
+              {f}
+            </p>
           ))}
         </div>
       </div>
